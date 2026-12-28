@@ -1,0 +1,329 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Kishan Kumar — Full Stack Developer</title>
+  <desc id="hero-desc">Animated developer profile banner for Kishan Kumar, Full Stack Software Engineer specializing in Next.js, React, Node.js, TypeScript, PostgreSQL, MongoDB, AWS Serverless, and AI Systems.</desc>
+
+  <defs>
+    <!-- Background gradient -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#0d1321"/>
+      <stop offset="100%" stop-color="#0b1020"/>
+    </linearGradient>
+
+    <!-- Border sheen -->
+    <linearGradient id="border-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55">
+        <animate attributeName="stop-color" values="#38bdf8;#818cf8;#34d399;#38bdf8" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#1e293b" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.45">
+        <animate attributeName="stop-color" values="#34d399;#38bdf8;#818cf8;#34d399" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <!-- Name animated gradient -->
+    <linearGradient id="name-grad" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="30%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#a5b4fc"/>
+      <stop offset="80%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+      <animate attributeName="x1" values="0%;-100%;0%" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="200%;100%;200%" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <!-- Aurora glow blobs -->
+    <radialGradient id="glow-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-indigo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-emerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Core glow -->
+    <radialGradient id="core-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#818cf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0d1321" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle grid pattern -->
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.22"/>
+    </pattern>
+
+    <!-- Clip card -->
+    <clipPath id="card-clip">
+      <rect x="2" y="2" width="1196" height="356" rx="18"/>
+    </clipPath>
+
+    <!-- Orbital paths for animateMotion -->
+    <path id="orbit-path-outer" d="M 965 190 m -148 0 a 148 118 0 1 0 296 0 a 148 118 0 1 0 -296 0"/>
+    <path id="orbit-path-inner" d="M 965 190 m -92 0 a 92 74 0 1 0 184 0 a 92 74 0 1 0 -184 0"/>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, 'Cascadia Code', 'Fira Code', Menlo, Monaco, Consolas, monospace;
+    }
+    .spin-slow {
+      transform-origin: 965px 190px;
+      animation: spin 28s linear infinite;
+    }
+    .spin-rev {
+      transform-origin: 965px 190px;
+      animation: spin-reverse 20s linear infinite;
+    }
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spin-reverse {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    .float-1 { animation: floatY 4.6s ease-in-out infinite; }
+    .float-2 { animation: floatY 5.4s ease-in-out infinite -1.2s; }
+    .float-3 { animation: floatY 4.2s ease-in-out infinite -2.4s; }
+    .float-4 { animation: floatY 5.0s ease-in-out infinite -0.7s; }
+    .float-5 { animation: floatY 4.8s ease-in-out infinite -3.1s; }
+    .float-6 { animation: floatY 5.6s ease-in-out infinite -1.8s; }
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .blink-cursor {
+      animation: blink 1s step-end infinite;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    /* Role crossfade cycle (12s total, 4s each) - starts crisp on role 1 */
+    .role-1 { animation: roleFade1 12s infinite; }
+    .role-2 { animation: roleFade2 12s infinite; opacity: 0; }
+    .role-3 { animation: roleFade3 12s infinite; opacity: 0; }
+    @keyframes roleFade1 {
+      0%, 28%  { opacity: 1; transform: translateY(0); }
+      33%      { opacity: 0; transform: translateY(-6px); }
+      95%      { opacity: 0; transform: translateY(6px); }
+      100%     { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes roleFade2 {
+      0%, 33%  { opacity: 0; transform: translateY(6px); }
+      38%, 61% { opacity: 1; transform: translateY(0); }
+      66%      { opacity: 0; transform: translateY(-6px); }
+      100%     { opacity: 0; transform: translateY(-6px); }
+    }
+    @keyframes roleFade3 {
+      0%, 66%  { opacity: 0; transform: translateY(6px); }
+      71%, 94% { opacity: 1; transform: translateY(0); }
+      99%      { opacity: 0; transform: translateY(-6px); }
+      100%     { opacity: 0; transform: translateY(-6px); }
+    }
+    .scanline {
+      animation: sweep 7s ease-in-out infinite;
+    }
+    @keyframes sweep {
+      0% { transform: translateX(-300px); opacity: 0; }
+      20% { opacity: 0.45; }
+      80% { opacity: 0.45; }
+      100% { transform: translateX(1300px); opacity: 0; }
+    }
+  </style>
+
+  <!-- Clipped card content -->
+  <g clip-path="url(#card-clip)">
+    <!-- Base -->
+    <rect x="0" y="0" width="1200" height="360" fill="url(#bg-grad)"/>
+    <rect x="0" y="0" width="1200" height="360" fill="url(#grid)"/>
+
+    <!-- Ambient drifting aurora glows -->
+    <circle cx="240" cy="120" r="260" fill="url(#glow-cyan)">
+      <animate attributeName="cx" values="220;320;220" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="100;160;100" dur="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="960" cy="190" r="290" fill="url(#glow-indigo)">
+      <animate attributeName="cx" values="980;900;980" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="180;220;180" dur="13s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="580" cy="340" r="220" fill="url(#glow-emerald)">
+      <animate attributeName="cx" values="520;680;520" dur="15s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Subtle floating dust particles -->
+    <circle cx="140" cy="290" r="1.6" fill="#38bdf8" opacity="0.55">
+      <animate attributeName="cy" values="290;240;290" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="480" cy="95" r="1.4" fill="#818cf8" opacity="0.5">
+      <animate attributeName="cy" values="95;140;95" dur="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.75;0.15" dur="8.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="670" cy="260" r="1.8" fill="#34d399" opacity="0.45">
+      <animate attributeName="cy" values="260;205;260" dur="6.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.7;0.2" dur="6.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="740" cy="115" r="1.3" fill="#38bdf8" opacity="0.5">
+      <animate attributeName="cy" values="115;85;115" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="380" cy="315" r="1.5" fill="#c084fc" opacity="0.4">
+      <animate attributeName="cy" values="315;275;315" dur="7.5s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Top chrome bar -->
+    <rect x="0" y="0" width="1200" height="44" fill="#0f172a" fill-opacity="0.72"/>
+    <line x1="0" y1="44" x2="1200" y2="44" stroke="#1e293b" stroke-width="1"/>
+    <!-- Light sheen sweeping across top bar line -->
+    <rect class="scanline" x="0" y="43" width="180" height="2" fill="url(#name-grad)" opacity="0.5"/>
+
+    <!-- Window traffic lights -->
+    <circle cx="28" cy="22" r="5.5" fill="#ff5f57" opacity="0.9"/>
+    <circle cx="48" cy="22" r="5.5" fill="#febc2e" opacity="0.9"/>
+    <circle cx="68" cy="22" r="5.5" fill="#28c840" opacity="0.9"/>
+    <text x="94" y="26.5" class="mono" font-size="12" fill="#94a3b8" letter-spacing="0.3">~/kishanachar8/profile</text>
+
+    <!-- Status badge pill -->
+    <g transform="translate(894, 10)">
+      <rect x="0" y="0" width="278" height="24" rx="12" fill="#064e3b" fill-opacity="0.45" stroke="#10b981" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="15" cy="12" r="4" fill="#34d399"/>
+      <circle cx="15" cy="12" r="4" fill="#34d399" opacity="0.7">
+        <animate attributeName="r" values="4;9;4" dur="2.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.75;0;0.75" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="28" y="16" class="mono" font-size="10.5" font-weight="600" fill="#6ee7b7" letter-spacing="0.6">RAMXORA AI · BENGALURU, IN</text>
+    </g>
+
+    <!-- LEFT CONTENT -->
+    <g transform="translate(64, 96)">
+      <!-- Eyebrow -->
+      <text x="0" y="0" class="mono" font-size="13" font-weight="600" fill="#38bdf8" letter-spacing="2.4">&gt;_ HELLO WORLD, I'M</text>
+
+      <!-- Name -->
+      <text x="0" y="64" class="sans" font-size="60" font-weight="800" fill="url(#name-grad)" letter-spacing="-1.2">Kishan Kumar</text>
+
+      <!-- Animated role switcher -->
+      <g transform="translate(0, 102)">
+        <text x="0" y="0" class="mono" font-size="18" fill="#38bdf8" font-weight="600">$</text>
+        <g transform="translate(20, 0)">
+          <text class="role-1 mono" x="0" y="0" font-size="18" font-weight="600" fill="#e2e8f0">Full Stack Engineer · Next.js, React &amp; Node.js<tspan fill="#34d399" class="blink-cursor"> ▌</tspan></text>
+          <text class="role-2 mono" x="0" y="0" font-size="18" font-weight="600" fill="#e2e8f0">AWS Serverless · Distributed Systems &amp; Valkey<tspan fill="#34d399" class="blink-cursor"> ▌</tspan></text>
+          <text class="role-3 mono" x="0" y="0" font-size="18" font-weight="600" fill="#e2e8f0">PostgreSQL, MongoDB &amp; Production AI Platforms<tspan fill="#34d399" class="blink-cursor"> ▌</tspan></text>
+        </g>
+      </g>
+
+      <!-- Tagline -->
+      <text x="0" y="142" class="sans" font-size="15.5" fill="#94a3b8">Building high-concurrency serverless platforms, caching layers, and secure</text>
+      <text x="0" y="164" class="sans" font-size="15.5" fill="#94a3b8">web systems — from 58% faster cold starts to production AI agents.</text>
+
+      <!-- Metric / quick info pills -->
+      <g transform="translate(0, 194)">
+        <!-- Pill 1 -->
+        <rect x="0" y="0" width="128" height="30" rx="8" fill="#1e293b" fill-opacity="0.7" stroke="#334155" stroke-width="1"/>
+        <circle cx="15" cy="15" r="3.5" fill="#38bdf8"/>
+        <text x="27" y="19.5" class="mono" font-size="11.5" font-weight="600" fill="#e2e8f0">3+ Yrs Exp</text>
+
+        <!-- Pill 2 -->
+        <rect x="140" y="0" width="174" height="30" rx="8" fill="#1e293b" fill-opacity="0.7" stroke="#334155" stroke-width="1"/>
+        <circle cx="155" cy="15" r="3.5" fill="#818cf8"/>
+        <text x="167" y="19.5" class="mono" font-size="11.5" font-weight="600" fill="#e2e8f0">Next.js · Node · TS</text>
+
+        <!-- Pill 3 -->
+        <rect x="326" y="0" width="154" height="30" rx="8" fill="#1e293b" fill-opacity="0.7" stroke="#334155" stroke-width="1"/>
+        <circle cx="341" cy="15" r="3.5" fill="#34d399"/>
+        <text x="353" y="19.5" class="mono" font-size="11.5" font-weight="600" fill="#e2e8f0">AWS Serverless</text>
+      </g>
+    </g>
+
+    <!-- RIGHT VISUAL: Animated Orbital Tech Core -->
+    <g>
+      <!-- Ambient halo -->
+      <circle cx="965" cy="190" r="150" fill="url(#core-glow)"/>
+
+      <!-- Outer ellipse track -->
+      <ellipse cx="965" cy="190" rx="148" ry="118" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="5 6" opacity="0.75"/>
+      <!-- Inner ellipse track -->
+      <ellipse cx="965" cy="190" rx="92" ry="74" fill="none" stroke="#475569" stroke-width="1" stroke-dasharray="3 5" opacity="0.65"/>
+
+      <!-- Slowly spinning accent rings -->
+      <g class="spin-slow">
+        <circle cx="965" cy="190" r="126" fill="none" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="28 360" stroke-linecap="round" opacity="0.65"/>
+        <circle cx="965" cy="190" r="126" fill="none" stroke="#818cf8" stroke-width="1.2" stroke-dasharray="22 360" stroke-dashoffset="190" stroke-linecap="round" opacity="0.65"/>
+      </g>
+      <g class="spin-rev">
+        <circle cx="965" cy="190" r="64" fill="none" stroke="#34d399" stroke-width="1.5" stroke-dasharray="18 190" stroke-linecap="round" opacity="0.75"/>
+      </g>
+
+      <!-- Signal pulses traveling along orbital ellipses -->
+      <circle r="3.5" fill="#38bdf8">
+        <animateMotion dur="9s" repeatCount="indefinite">
+          <mpath href="#orbit-path-outer"/>
+        </animateMotion>
+      </circle>
+      <circle r="3" fill="#34d399">
+        <animateMotion dur="6.5s" repeatCount="indefinite">
+          <mpath href="#orbit-path-inner"/>
+        </animateMotion>
+      </circle>
+
+      <!-- Center Hex Core -->
+      <g transform="translate(965, 190)">
+        <polygon points="0,-42 36,-21 36,21 0,42 -36,21 -36,-21" fill="#0f172a" stroke="#38bdf8" stroke-width="1.8" stroke-opacity="0.85">
+          <animate attributeName="stroke" values="#38bdf8;#818cf8;#34d399;#38bdf8" dur="6s" repeatCount="indefinite"/>
+        </polygon>
+        <polygon points="0,-32 27.5,-16 27.5,16 0,32 -27.5,16 -27.5,-16" fill="#1e293b" fill-opacity="0.65"/>
+        <text x="0" y="7" text-anchor="middle" class="mono" font-size="22" font-weight="700" fill="#f8fafc">&lt;/&gt;</text>
+      </g>
+
+      <!-- Floating Tech Pills (outer g positions, inner g animates float) -->
+      <g transform="translate(832, 78)">
+        <g class="float-1">
+          <rect x="0" y="0" width="76" height="26" rx="13" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.8"/>
+          <text x="38" y="17" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#7dd3fc">Next.js</text>
+        </g>
+      </g>
+      <g transform="translate(1038, 84)">
+        <g class="float-2">
+          <rect x="0" y="0" width="76" height="26" rx="13" fill="#0f172a" stroke="#34d399" stroke-width="1.2" stroke-opacity="0.8"/>
+          <text x="38" y="17" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#6ee7b7">Node.js</text>
+        </g>
+      </g>
+      <g transform="translate(1078, 178)">
+        <g class="float-3">
+          <rect x="0" y="0" width="58" height="26" rx="13" fill="#0f172a" stroke="#818cf8" stroke-width="1.2" stroke-opacity="0.8"/>
+          <text x="29" y="17" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#c7d2fe">AWS</text>
+        </g>
+      </g>
+      <g transform="translate(1020, 276)">
+        <g class="float-4">
+          <rect x="0" y="0" width="74" height="26" rx="13" fill="#0f172a" stroke="#f87171" stroke-width="1.2" stroke-opacity="0.75"/>
+          <text x="37" y="17" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#fca5a5">Valkey</text>
+        </g>
+      </g>
+      <g transform="translate(818, 276)">
+        <g class="float-5">
+          <rect x="0" y="0" width="88" height="26" rx="13" fill="#0f172a" stroke="#34d399" stroke-width="1.2" stroke-opacity="0.75"/>
+          <text x="44" y="17" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#6ee7b7">Postgres</text>
+        </g>
+      </g>
+      <g transform="translate(788, 178)">
+        <g class="float-6">
+          <rect x="0" y="0" width="54" height="26" rx="13" fill="#0f172a" stroke="#c084fc" stroke-width="1.2" stroke-opacity="0.8"/>
+          <text x="27" y="17" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#e9d5ff">TS</text>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="2" y="2" width="1196" height="356" rx="18" fill="none" stroke="url(#border-grad)" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-labelledby="footer-title">
+  <title id="footer-title">Footer Wave — First, solve the problem. Then, write the code.</title>
+
+  <defs>
+    <linearGradient id="wave-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.38"/>
+      <stop offset="50%" stop-color="#4f46e5" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.38"/>
+    </linearGradient>
+    <linearGradient id="wave-2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="wave-3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#1e293b" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.85"/>
+    </linearGradient>
+    <clipPath id="footer-clip">
+      <rect x="0" y="0" width="1200" height="170" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'Cascadia Code', 'Fira Code', Menlo, monospace; }
+  </style>
+
+  <g clip-path="url(#footer-clip)">
+    <rect x="0" y="0" width="1200" height="170" fill="#0b0f19"/>
+
+    <!-- Wave 1 -->
+    <path fill="url(#wave-1)">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="
+          M0,78 C200,48 400,108 600,76 C800,44 1000,106 1200,74 L1200,170 L0,170 Z;
+          M0,74 C220,108 420,44 620,82 C820,112 1020,46 1200,78 L1200,170 L0,170 Z;
+          M0,78 C200,48 400,108 600,76 C800,44 1000,106 1200,74 L1200,170 L0,170 Z
+        "/>
+    </path>
+
+    <!-- Wave 2 -->
+    <path fill="url(#wave-2)">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="
+          M0,98 C240,126 480,68 720,100 C960,128 1100,78 1200,96 L1200,170 L0,170 Z;
+          M0,96 C220,66 460,126 700,92 C940,62 1100,122 1200,98 L1200,170 L0,170 Z;
+          M0,98 C240,126 480,68 720,100 C960,128 1100,78 1200,96 L1200,170 L0,170 Z
+        "/>
+    </path>
+
+    <!-- Wave 3 foreground -->
+    <path fill="url(#wave-3)">
+      <animate attributeName="d" dur="11s" repeatCount="indefinite"
+        values="
+          M0,120 C260,102 520,136 780,118 C1000,104 1120,130 1200,116 L1200,170 L0,170 Z;
+          M0,118 C240,136 500,102 760,122 C980,138 1100,106 1200,120 L1200,170 L0,170 Z;
+          M0,120 C260,102 520,136 780,118 C1000,104 1120,130 1200,116 L1200,170 L0,170 Z
+        "/>
+    </path>
+
+    <!-- Text -->
+    <text x="600" y="54" text-anchor="middle" class="sans" font-size="18" font-weight="600" fill="#f1f5f9" font-style="italic">“First, solve the problem. Then, write the code.”</text>
+    <text x="600" y="148" text-anchor="middle" class="mono" font-size="12.5" fill="#94a3b8" letter-spacing="0.6">THANKS FOR VISITING · LET'S BUILD SOMETHING RELIABLE TOGETHER</text>
+  </g>
+</svg>
