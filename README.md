@@ -1,41 +1,41 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=205&section=header&text=Hi%20%F0%9F%91%8B%2C%20I'm%20Kishan%20Kumar&fontSize=44&fontColor=fff&animation=twinkling&fontAlignY=34&desc=Full%20Stack%20Software%20Engineer%20%7C%20Next.js%20%C2%B7%20Node.js%20%C2%B7%20AWS%20Serverless&descAlignY=58&descSize=17" width="100%" alt="Kishan Kumar — Full Stack Software Engineer"/>
+<!-- Cyber-Aurora Animated Hero -->
+<img src="./assets/cyber-hero.svg" alt="Kishan Kumar — Full Stack Software Engineer" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2500&pause=700&color=9D72FF&center=true&vCenter=true&width=760&height=65&lines=Full+Stack+Engineer+%40+Ramxora+AI+%F0%9F%9A%80;Next.js+16+%7C+React+19+%7C+Node.js+%7C+TypeScript+%E2%9A%A1;AWS+Serverless+%7C+PostgreSQL+%7C+ElastiCache+Valkey+%F0%9F%94%A5;Building+High-Concurrency+%26+AI+Platforms+%F0%9F%A4%96)](https://github.com/kishanachar8)
+<!-- Animated Neon Typing Ribbon -->
+<a href="https://github.com/kishanachar8">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2400&pause=650&color=FF79C6&center=true&vCenter=true&width=820&height=56&lines=Full+Stack+Engineer+%40+Ramxora+AI+%F0%9F%9A%80;Next.js+16+%7C+React+19+%7C+Node.js+%7C+TypeScript+%E2%9A%A1;AWS+Serverless+%7C+PostgreSQL+%7C+ElastiCache+Valkey+%F0%9F%94%A5;58.1%25+Faster+Lambda+p99+%C2%B7+68+DB+Indexes+%C2%B7+Zero+Oversell+%F0%9F%A4%96" alt="Typing animation"/>
+</a>
+
+<!-- Connect Action Bar -->
+<p>
+  <a href="https://linkedin.com/in/kishan-kumar-dev"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://kishan-portfolio-five.vercel.app"><img src="https://img.shields.io/badge/Portfolio-6E40C9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="mailto:kishanachar8@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+  <a href="https://github.com/kishanachar8"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+</p>
 
 </div>
+
+<!-- 01 // ABOUT ME -->
+<p align="center">
+  <img src="./assets/sec-about.svg" alt="01 About Me" width="100%" />
+</p>
 
 <img align="right" alt="Coding animation" width="370" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
 
-### <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="28"/> About Me
+### <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="28"/> Hey, I'm Kishan Kumar!
 
 - 💼 **Full Stack Software Engineer** at **Ramxora AI Pvt Ltd** *(Bengaluru)*
-- 🚀 **3+ years** building scalable e-commerce, EdTech, and enterprise SaaS platforms
-- ⚡ Strong in **Next.js 16, React 19, Node.js, TypeScript, PostgreSQL, MongoDB &amp; AWS Serverless**
-- 🔐 Passionate about **high-concurrency backends, distributed caching, performance tuning &amp; app security**
-- 👨‍💻 Explore my portfolio at [**kishan-portfolio-five.vercel.app**](https://kishan-portfolio-five.vercel.app)
-- 🎓 **B.E. in Information Science &amp; Engineering** — Canara Engineering College, Mangaluru *(2023)*
-- 📫 Reach me at [**kishanachar8@gmail.com**](mailto:kishanachar8@gmail.com)
+- 🚀 **3+ years** building scalable e-commerce, EdTech &amp; enterprise SaaS platforms
+- ⚡ Specialized in **Next.js 16, React 19, Node.js, TypeScript, PostgreSQL, MongoDB &amp; AWS Serverless**
+- 🔐 Deep into **high-concurrency backends, Valkey/Redis caching, performance tuning &amp; app security**
+- 👨‍💻 Portfolio: [**kishan-portfolio-five.vercel.app**](https://kishan-portfolio-five.vercel.app)
+- 🎓 **B.E. in Information Science &amp; Engineering** — Canara Engineering College *(2023)*
+- 📫 Say hi: [**kishanachar8@gmail.com**](mailto:kishanachar8@gmail.com)
 
 <br clear="right"/>
-
-<p align="center">
-  <img src="./assets/section-divider.svg" width="100%" alt=""/>
-</p>
-
-### 🌐 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kishan-kumar-dev)
-[![Portfolio](https://img.shields.io/badge/Portfolio-6E40C9?style=for-the-badge&logo=vercel&logoColor=white)](https://kishan-portfolio-five.vercel.app)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kishanachar8@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kishanachar8)
-
-</div>
-
-<br/>
 
 <p align="center">
   <img src="./assets/terminal-bio.svg" alt="Interactive Terminal Bio" width="100%" />
@@ -45,11 +45,14 @@
   <img src="./assets/impact-metrics.svg" alt="Engineering Impact Highlights" width="100%" />
 </p>
 
+<!-- 02 // TECH ARSENAL & ARCHITECTURE -->
 <p align="center">
-  <img src="./assets/section-divider.svg" width="100%" alt=""/>
+  <img src="./assets/sec-stack.svg" alt="02 Tech Arsenal and Architecture" width="100%" />
 </p>
 
-### 🛠️ Tech Stack
+<p align="center">
+  <img src="./assets/animated-architecture.svg" alt="Live Production Architecture Flow" width="100%" />
+</p>
 
 <div align="center">
 
@@ -90,11 +93,10 @@
 
 </div>
 
+<!-- 03 // EXPERIENCE -->
 <p align="center">
-  <img src="./assets/section-divider.svg" width="100%" alt=""/>
+  <img src="./assets/sec-exp.svg" alt="03 Experience" width="100%" />
 </p>
-
-### 💼 Experience
 
 **Full Stack Software Engineer · Ramxora AI Pvt Ltd** — Bengaluru &nbsp;|&nbsp; *Sep 2026 – Present*
 - Architected checkout concurrency &amp; 5-minute stock reservations with **Valkey distributed locks**, idempotent replay, ordered row-level locking, and webhook-driven recovery.
@@ -111,11 +113,10 @@
 - Built RBAC dashboards with Redis JWT sessions (**60%** fewer brute-force attacks), AWS (**EC2, S3**) deploys, and MySQL migrations.
 - Engineered an AI interview suite (**20%** faster loads), cut MongoDB latency by **66%** (`600ms → 200ms`), and cut bot fraud by **80%** with Google OAuth 2.0 &amp; QR verification.
 
+<!-- 04 // FEATURED PROJECTS & CREDENTIALS -->
 <p align="center">
-  <img src="./assets/section-divider.svg" width="100%" alt=""/>
+  <img src="./assets/sec-projects.svg" alt="04 Featured Projects and Credentials" width="100%" />
 </p>
-
-### 🚀 Featured Projects
 
 <table>
   <thead>
@@ -160,8 +161,6 @@
   </tbody>
 </table>
 
-### 🏆 Certifications &amp; Credentials
-
 <div align="center">
 
 ![Anthropic](https://img.shields.io/badge/Anthropic-Claude_Platform_101-191919?style=for-the-badge&logo=anthropic&logoColor=D97757)
@@ -173,27 +172,22 @@
 
 </div>
 
+<!-- 05 // ANALYTICS & CONTRIBUTION JOURNEY -->
 <p align="center">
-  <img src="./assets/section-divider.svg" width="100%" alt=""/>
+  <img src="./assets/sec-analytics.svg" alt="05 Analytics and Contribution Journey" width="100%" />
 </p>
-
-### 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=kishanachar8&show_icons=true&locale=en&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D72FF&icon_color=9D72FF&text_color=C9D1D9" alt="GitHub Stats"/>
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=kishanachar8&theme=tokyonight&hide_border=true&background=0D1117&ring=9D72FF&fire=FF79C6&currStreakLabel=9D72FF" alt="GitHub Streak"/>
+<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=kishanachar8&show_icons=true&locale=en&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D72FF&icon_color=FF79C6&text_color=C9D1D9" alt="GitHub Stats"/>
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=kishanachar8&theme=tokyonight&hide_border=true&background=0D1117&ring=9D72FF&fire=FF79C6&currStreakLabel=38BDF8" alt="GitHub Streak"/>
 
 <br/><br/>
 
-<img height="215" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kishanachar8&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D72FF" alt="Top Languages"/>
+<img height="215" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kishanachar8&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF79C6" alt="Top Languages"/>
 <img height="215" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kishanachar8&theme=tokyonight&utcOffset=5.5" alt="Productive Time"/>
 
-</div>
-
-### 🐍 Contribution Journey
-
-<div align="center">
+<br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kishanachar8/kishanachar8/output/github-contribution-grid-snake-dark.svg"/>
@@ -201,23 +195,18 @@
   <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/kishanachar8/kishanachar8/output/github-contribution-grid-snake-dark.svg"/>
 </picture>
 
-</div>
+<br/><br/>
 
-### 📈 Activity Graph
+[![Kishan's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=kishanachar8&theme=react-dark&hide_border=true&area=true&bg_color=0D1117&color=9D72FF&line=FF79C6&point=38BDF8)](https://github.com/kishanachar8)
 
-<div align="center">
-
-[![Kishan's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=kishanachar8&theme=react-dark&hide_border=true&area=true&bg_color=0D1117&color=9D72FF&line=FF79C6&point=FFFFFF)](https://github.com/kishanachar8)
-
-</div>
-
-<div align="center">
+<br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=kishanachar8&label=Profile%20Views&color=9D72FF&style=for-the-badge)
 [![GitHub followers](https://img.shields.io/github/followers/kishanachar8?label=Followers&style=for-the-badge&color=6E40C9)](https://github.com/kishanachar8)
 
-<br/>
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt=""/>
+<!-- Animated Neon Cyber-Wave Footer -->
+<img src="./assets/neon-footer.svg" alt="Thanks for visiting — First, solve the problem. Then, write the code." width="100%" />
 
 </div>

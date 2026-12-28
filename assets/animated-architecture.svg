@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-labelledby="arch-title">
+  <title id="arch-title">Live Production Architecture Flow</title>
+
+  <defs>
+    <linearGradient id="ar-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090c1a"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="ar-border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6e40c9"/>
+      <stop offset="50%" stop-color="#ff79c6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <!-- Data paths -->
+    <path id="p-client-api" d="M 225 130 L 345 130"/>
+    <path id="p-api-valkey" d="M 595 110 C 660 110, 680 62, 745 62"/>
+    <path id="p-api-pg" d="M 595 130 L 745 130"/>
+    <path id="p-api-ai" d="M 595 150 C 660 150, 680 198, 745 198"/>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'Cascadia Code', 'Fira Code', Menlo, monospace; }
+    .dash-flow {
+      stroke-dasharray: 6 6;
+      animation: flow 1.2s linear infinite;
+    }
+    @keyframes flow {
+      from { stroke-dashoffset: 24; }
+      to { stroke-dashoffset: 0; }
+    }
+    .pulse-dot { animation: pd 2s ease-in-out infinite; }
+    @keyframes pd { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+  </style>
+
+  <!-- Container -->
+  <rect x="2" y="2" width="1196" height="246" rx="16" fill="url(#ar-bg)" stroke="url(#ar-border)" stroke-width="1.3" stroke-opacity="0.7"/>
+
+  <!-- Title bar -->
+  <text x="28" y="28" class="mono" font-size="11.5" font-weight="700" fill="#ff79c6" letter-spacing="1.6">⚡ PRODUCTION ARCHITECTURE · LIVE REQUEST FLOW</text>
+  <circle class="pulse-dot" cx="1108" cy="24" r="4" fill="#34d399"/>
+  <text x="1120" y="28" class="mono" font-size="10.5" fill="#6ee7b7">ACTIVE</text>
+
+  <!-- Animated flow tracks -->
+  <path d="M 225 130 L 345 130" fill="none" stroke="#9d72ff" stroke-width="2" class="dash-flow" opacity="0.75"/>
+  <path d="M 595 110 C 660 110, 680 62, 745 62" fill="none" stroke="#ff79c6" stroke-width="2" class="dash-flow" opacity="0.75"/>
+  <path d="M 595 130 L 745 130" fill="none" stroke="#38bdf8" stroke-width="2" class="dash-flow" opacity="0.75"/>
+  <path d="M 595 150 C 660 150, 680 198, 745 198" fill="none" stroke="#34d399" stroke-width="2" class="dash-flow" opacity="0.75"/>
+
+  <!-- Traveling glowing packets -->
+  <circle r="4.5" fill="#f8fafc"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#p-client-api"/></animateMotion></circle>
+  <circle r="4" fill="#ff79c6"><animateMotion dur="1.9s" repeatCount="indefinite"><mpath href="#p-api-valkey"/></animateMotion></circle>
+  <circle r="4" fill="#38bdf8"><animateMotion dur="1.7s" repeatCount="indefinite" begin="-0.5s"><mpath href="#p-api-pg"/></animateMotion></circle>
+  <circle r="4" fill="#34d399"><animateMotion dur="2.1s" repeatCount="indefinite" begin="-1.0s"><mpath href="#p-api-ai"/></animateMotion></circle>
+
+  <!-- Node 1: Frontend -->
+  <g transform="translate(28, 86)">
+    <rect width="197" height="88" rx="12" fill="#131026" stroke="#9d72ff" stroke-width="1.5"/>
+    <rect x="0" y="0" width="197" height="4" rx="2" fill="#9d72ff"/>
+    <circle class="pulse-dot" cx="18" cy="24" r="4" fill="#9d72ff"/>
+    <text x="30" y="28" class="sans" font-size="14" font-weight="700" fill="#f8fafc">Next.js 16 · React 19</text>
+    <text x="16" y="52" class="mono" font-size="10.5" fill="#cbd5e1">HttpOnly · Nonce CSP</text>
+    <text x="16" y="70" class="mono" font-size="10.5" fill="#94a3b8">28 Zustand Stores · Proxy</text>
+  </g>
+
+  <!-- Node 2: Serverless Core -->
+  <g transform="translate(345, 76)">
+    <rect width="250" height="108" rx="12" fill="#16112b" stroke="#ff79c6" stroke-width="1.6"/>
+    <rect x="0" y="0" width="250" height="4" rx="2" fill="#ff79c6"/>
+    <circle class="pulse-dot" cx="18" cy="25" r="4" fill="#ff79c6"/>
+    <text x="30" y="29" class="sans" font-size="14.5" font-weight="700" fill="#f8fafc">AWS Lambda (16 Services)</text>
+    <text x="16" y="53" class="mono" font-size="10.5" fill="#e2e8f0">API Gateway · esbuild · arm64</text>
+    <text x="16" y="72" class="mono" font-size="10.5" fill="#ff79c6">p99 Cold Start: -58.1%</text>
+    <text x="16" y="90" class="mono" font-size="10.5" fill="#94a3b8">Idempotent · Rate-Limited</text>
+  </g>
+
+  <!-- Node 3a: Valkey -->
+  <g transform="translate(745, 36)">
+    <rect width="425" height="52" rx="10" fill="#1b1126" stroke="#ff79c6" stroke-width="1.3"/>
+    <circle class="pulse-dot" cx="18" cy="26" r="4" fill="#ff79c6"/>
+    <text x="32" y="23" class="sans" font-size="13" font-weight="700" fill="#f8fafc">ElastiCache Valkey · Redis</text>
+    <text x="32" y="40" class="mono" font-size="10.5" fill="#fbcfe8">Distributed Locks · SWR Cache · Request Coalescing</text>
+    <text x="408" y="30" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#34d399">0 OVERSELL</text>
+  </g>
+
+  <!-- Node 3b: PostgreSQL -->
+  <g transform="translate(745, 104)">
+    <rect width="425" height="52" rx="10" fill="#0d192b" stroke="#38bdf8" stroke-width="1.3"/>
+    <circle class="pulse-dot" cx="18" cy="26" r="4" fill="#38bdf8"/>
+    <text x="32" y="23" class="sans" font-size="13" font-weight="700" fill="#f8fafc">PostgreSQL RDS · MongoDB</text>
+    <text x="32" y="40" class="mono" font-size="10.5" fill="#bae6fd">Central Pooling · Read-Replicas · 68 Indexes</text>
+    <text x="408" y="30" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#38bdf8">-66% QUERY</text>
+  </g>
+
+  <!-- Node 3c: SQS & AI Agents -->
+  <g transform="translate(745, 172)">
+    <rect width="425" height="52" rx="10" fill="#0c1f1d" stroke="#34d399" stroke-width="1.3"/>
+    <circle class="pulse-dot" cx="18" cy="26" r="4" fill="#34d399"/>
+    <text x="32" y="23" class="sans" font-size="13" font-weight="700" fill="#f8fafc">SQS Queues · AI Agents</text>
+    <text x="32" y="40" class="mono" font-size="10.5" fill="#a7f3d0">OpenAI / Anthropic · WhatsApp Cloud API · BullMQ</text>
+    <text x="408" y="30" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#34d399">TOKEN GUARD</text>
+  </g>
+</svg>

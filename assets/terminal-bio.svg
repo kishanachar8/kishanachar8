@@ -62,10 +62,19 @@
       0%, 49% { opacity: 1; }
       50%, 100% { opacity: 0; }
     }
+    .chase {
+      stroke-dasharray: 240 2800;
+      animation: ch 6s linear infinite;
+    }
+    @keyframes ch {
+      from { stroke-dashoffset: 3040; }
+      to { stroke-dashoffset: 0; }
+    }
   </style>
 
   <!-- Container -->
-  <rect x="2" y="2" width="1196" height="316" rx="14" fill="url(#term-bg)" stroke="url(#term-border)" stroke-width="1.2"/>
+  <rect x="2" y="2" width="1196" height="316" rx="14" fill="url(#term-bg)" stroke="url(#term-border)" stroke-width="1.3"/>
+  <rect class="chase" x="2" y="2" width="1196" height="316" rx="14" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-opacity="0.7"/>
 
   <!-- Header bar -->
   <path d="M 2 16 A 14 14 0 0 1 16 2 L 1184 2 A 14 14 0 0 1 1198 16 L 1198 38 L 2 38 Z" fill="#161b22"/>
