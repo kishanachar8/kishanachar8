@@ -19,6 +19,7 @@
 <!-- Connect Action Bar -->
 <p>
   <a href="https://linkedin.com/in/kishan-kumar-dev"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://kishankumardev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-6E40C9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="mailto:kishanachar8@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
   <a href="https://github.com/kishanachar8"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
@@ -42,6 +43,7 @@
 - 🚀 **3+ years** building scalable e-commerce, EdTech &amp; enterprise SaaS platforms
 - ⚡ Specialized in **Next.js 16, React 19, Node.js, TypeScript, PostgreSQL, MongoDB &amp; AWS Serverless**
 - 🔐 Deep into **high-concurrency backends, Valkey/Redis caching, performance tuning &amp; app security**
+- 👨‍💻 Portfolio: [**kishankumardev.vercel.app**](https://kishankumardev.vercel.app/)
 - 🎓 **B.E. in Information Science &amp; Engineering** — Canara Engineering College *(2023)*
 - 📫 Say hi: [**kishanachar8@gmail.com**](mailto:kishanachar8@gmail.com)
 
