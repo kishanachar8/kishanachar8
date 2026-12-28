@@ -82,6 +82,7 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+<br/>
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
 ![Semgrep](https://img.shields.io/badge/Semgrep-2DD4BF?style=for-the-badge&logo=semgrep&logoColor=0f172a)
@@ -180,11 +181,13 @@
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=kishanachar8&show_icons=true&locale=en&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D72FF&icon_color=9D72FF&text_color=C9D1D9" alt="GitHub Stats"/>
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=kishanachar8&theme=tokyonight&hide_border=true&background=0D1117&ring=9D72FF&fire=FF79C6&currStreakLabel=9D72FF" alt="GitHub Streak"/>
+<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=kishanachar8&show_icons=true&locale=en&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D72FF&icon_color=9D72FF&text_color=C9D1D9" alt="GitHub Stats"/>
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=kishanachar8&theme=tokyonight&hide_border=true&background=0D1117&ring=9D72FF&fire=FF79C6&currStreakLabel=9D72FF" alt="GitHub Streak"/>
 
-<img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kishanachar8&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D72FF" alt="Top Languages"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kishanachar8&theme=tokyonight&utcOffset=5.5" alt="Productive Time"/>
+<br/><br/>
+
+<img height="215" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kishanachar8&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D72FF" alt="Top Languages"/>
+<img height="215" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kishanachar8&theme=tokyonight&utcOffset=5.5" alt="Productive Time"/>
 
 </div>
 
