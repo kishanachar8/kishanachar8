@@ -1,11 +1,19 @@
 <div align="center">
 
-<!-- Cyber-Aurora Animated Hero -->
-<img src="./assets/cyber-hero.svg" alt="Kishan Kumar — Full Stack Software Engineer" width="100%" />
+<!-- Adaptive Cyber-Aurora Animated Hero (auto dark/light via system theme) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cyber-hero.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cyber-hero-light.svg"/>
+  <img src="./assets/cyber-hero.svg" alt="Kishan Kumar — Full Stack Software Engineer" width="100%"/>
+</picture>
 
-<!-- Animated Neon Typing Ribbon -->
+<!-- Adaptive Animated Typing Ribbon -->
 <a href="https://github.com/kishanachar8">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2400&pause=650&color=FF79C6&center=true&vCenter=true&width=820&height=56&lines=Full+Stack+Engineer+%40+Ramxora+AI+%F0%9F%9A%80;Next.js+16+%7C+React+19+%7C+Node.js+%7C+TypeScript+%E2%9A%A1;AWS+Serverless+%7C+PostgreSQL+%7C+ElastiCache+Valkey+%F0%9F%94%A5;58.1%25+Faster+Lambda+p99+%C2%B7+68+DB+Indexes+%C2%B7+Zero+Oversell+%F0%9F%A4%96" alt="Typing animation"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2400&pause=650&color=FF79C6&center=true&vCenter=true&width=820&height=56&lines=Full+Stack+Engineer+%40+Ramxora+AI+%F0%9F%9A%80;Next.js+16+%7C+React+19+%7C+Node.js+%7C+TypeScript+%E2%9A%A1;AWS+Serverless+%7C+PostgreSQL+%7C+ElastiCache+Valkey+%F0%9F%94%A5;58.1%25+Faster+Lambda+p99+%C2%B7+68+DB+Indexes+%C2%B7+Zero+Oversell+%F0%9F%A4%96"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2400&pause=650&color=6D28D9&center=true&vCenter=true&width=820&height=56&lines=Full+Stack+Engineer+%40+Ramxora+AI+%F0%9F%9A%80;Next.js+16+%7C+React+19+%7C+Node.js+%7C+TypeScript+%E2%9A%A1;AWS+Serverless+%7C+PostgreSQL+%7C+ElastiCache+Valkey+%F0%9F%94%A5;58.1%25+Faster+Lambda+p99+%C2%B7+68+DB+Indexes+%C2%B7+Zero+Oversell+%F0%9F%A4%96"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2400&pause=650&color=FF79C6&center=true&vCenter=true&width=820&height=56&lines=Full+Stack+Engineer+%40+Ramxora+AI+%F0%9F%9A%80;Next.js+16+%7C+React+19+%7C+Node.js+%7C+TypeScript+%E2%9A%A1;AWS+Serverless+%7C+PostgreSQL+%7C+ElastiCache+Valkey+%F0%9F%94%A5;58.1%25+Faster+Lambda+p99+%C2%B7+68+DB+Indexes+%C2%B7+Zero+Oversell+%F0%9F%A4%96" alt="Typing animation"/>
+  </picture>
 </a>
 
 <!-- Connect Action Bar -->
@@ -19,7 +27,11 @@
 
 <!-- 01 // ABOUT ME -->
 <p align="center">
-  <img src="./assets/sec-about.svg" alt="01 About Me" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-about.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-about-light.svg"/>
+    <img src="./assets/sec-about.svg" alt="01 About Me" width="100%"/>
+  </picture>
 </p>
 
 <img align="right" alt="Coding animation" width="370" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
@@ -36,20 +48,36 @@
 <br clear="right"/>
 
 <p align="center">
-  <img src="./assets/terminal-bio.svg" alt="Interactive Terminal Bio" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-bio.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-bio-light.svg"/>
+    <img src="./assets/terminal-bio.svg" alt="Interactive Terminal Bio" width="100%"/>
+  </picture>
 </p>
 
 <p align="center">
-  <img src="./assets/impact-metrics.svg" alt="Engineering Impact Highlights" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/impact-metrics.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/impact-metrics-light.svg"/>
+    <img src="./assets/impact-metrics.svg" alt="Engineering Impact Highlights" width="100%"/>
+  </picture>
 </p>
 
 <!-- 02 // TECH ARSENAL & ARCHITECTURE -->
 <p align="center">
-  <img src="./assets/sec-stack.svg" alt="02 Tech Arsenal and Architecture" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-stack.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-stack-light.svg"/>
+    <img src="./assets/sec-stack.svg" alt="02 Tech Arsenal and Architecture" width="100%"/>
+  </picture>
 </p>
 
 <p align="center">
-  <img src="./assets/animated-architecture.svg" alt="Live Production Architecture Flow" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/animated-architecture.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/animated-architecture-light.svg"/>
+    <img src="./assets/animated-architecture.svg" alt="Live Production Architecture Flow" width="100%"/>
+  </picture>
 </p>
 
 <div align="center">
@@ -93,7 +121,11 @@
 
 <!-- 03 // EXPERIENCE -->
 <p align="center">
-  <img src="./assets/sec-exp.svg" alt="03 Experience" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-exp.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-exp-light.svg"/>
+    <img src="./assets/sec-exp.svg" alt="03 Experience" width="100%"/>
+  </picture>
 </p>
 
 **Full Stack Software Engineer · Ramxora AI Pvt Ltd** — Bengaluru &nbsp;|&nbsp; *Sep 2026 – Present*
@@ -113,7 +145,11 @@
 
 <!-- 04 // FEATURED PROJECTS & CREDENTIALS -->
 <p align="center">
-  <img src="./assets/sec-projects.svg" alt="04 Featured Projects and Credentials" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-projects.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-projects-light.svg"/>
+    <img src="./assets/sec-projects.svg" alt="04 Featured Projects and Credentials" width="100%"/>
+  </picture>
 </p>
 
 <table>
@@ -172,18 +208,38 @@
 
 <!-- 05 // ANALYTICS & CONTRIBUTION JOURNEY -->
 <p align="center">
-  <img src="./assets/sec-analytics.svg" alt="05 Analytics and Contribution Journey" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-analytics.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-analytics-light.svg"/>
+    <img src="./assets/sec-analytics.svg" alt="05 Analytics and Contribution Journey" width="100%"/>
+  </picture>
 </p>
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=kishanachar8&show_icons=true&locale=en&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D72FF&icon_color=FF79C6&text_color=C9D1D9" alt="GitHub Stats"/>
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=kishanachar8&theme=tokyonight&hide_border=true&background=0D1117&ring=9D72FF&fire=FF79C6&currStreakLabel=38BDF8" alt="GitHub Streak"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=kishanachar8&show_icons=true&locale=en&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D72FF&icon_color=FF79C6&text_color=C9D1D9"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=kishanachar8&show_icons=true&locale=en&theme=default&hide_border=true&bg_color=FFFFFF&title_color=6D28D9&icon_color=DB2777&text_color=1E293B"/>
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=kishanachar8&show_icons=true&locale=en&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D72FF&icon_color=FF79C6&text_color=C9D1D9" alt="GitHub Stats"/>
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=kishanachar8&theme=tokyonight&hide_border=true&background=0D1117&ring=9D72FF&fire=FF79C6&currStreakLabel=38BDF8"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=kishanachar8&hide_border=true&background=FFFFFF&stroke=E2E8F0&ring=7C3AED&fire=DB2777&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=0284C7&sideLabels=334155&dates=64748B"/>
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=kishanachar8&theme=tokyonight&hide_border=true&background=0D1117&ring=9D72FF&fire=FF79C6&currStreakLabel=38BDF8" alt="GitHub Streak"/>
+</picture>
 
 <br/><br/>
 
-<img height="215" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kishanachar8&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF79C6" alt="Top Languages"/>
-<img height="215" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kishanachar8&theme=tokyonight&utcOffset=5.5" alt="Productive Time"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kishanachar8&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF79C6"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kishanachar8&layout=compact&theme=default&hide_border=true&bg_color=FFFFFF&title_color=6D28D9&text_color=1E293B"/>
+  <img height="215" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kishanachar8&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF79C6" alt="Top Languages"/>
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kishanachar8&theme=tokyonight&utcOffset=5.5"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kishanachar8&theme=default&utcOffset=5.5"/>
+  <img height="215" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kishanachar8&theme=tokyonight&utcOffset=5.5" alt="Productive Time"/>
+</picture>
 
 <br/><br/>
 
@@ -195,16 +251,26 @@
 
 <br/><br/>
 
-[![Kishan's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=kishanachar8&theme=react-dark&hide_border=true&area=true&bg_color=0D1117&color=9D72FF&line=FF79C6&point=38BDF8)](https://github.com/kishanachar8)
+<a href="https://github.com/kishanachar8">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=kishanachar8&theme=react-dark&hide_border=true&area=true&bg_color=0D1117&color=9D72FF&line=FF79C6&point=38BDF8"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=kishanachar8&theme=minimal&hide_border=true&area=true&bg_color=FFFFFF&color=475569&line=7C3AED&point=DB2777&area_color=DDD6FE"/>
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=kishanachar8&theme=react-dark&hide_border=true&area=true&bg_color=0D1117&color=9D72FF&line=FF79C6&point=38BDF8" alt="Kishan's GitHub Activity Graph"/>
+  </picture>
+</a>
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=kishanachar8&label=Profile%20Views&color=9D72FF&style=for-the-badge)
-[![GitHub followers](https://img.shields.io/github/followers/kishanachar8?label=Followers&style=for-the-badge&color=6E40C9)](https://github.com/kishanachar8)
+![Profile Views](https://komarev.com/ghpvc/?username=kishanachar8&label=Profile%20Views&color=6D28D9&style=for-the-badge)
+[![GitHub followers](https://img.shields.io/github/followers/kishanachar8?label=Followers&style=for-the-badge&color=DB2777)](https://github.com/kishanachar8)
 
 <br/><br/>
 
-<!-- Animated Neon Cyber-Wave Footer -->
-<img src="./assets/neon-footer.svg" alt="Thanks for visiting — First, solve the problem. Then, write the code." width="100%" />
+<!-- Adaptive Animated Cyber-Wave Footer -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/neon-footer.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/neon-footer-light.svg"/>
+  <img src="./assets/neon-footer.svg" alt="Thanks for visiting — First, solve the problem. Then, write the code." width="100%"/>
+</picture>
 
 </div>

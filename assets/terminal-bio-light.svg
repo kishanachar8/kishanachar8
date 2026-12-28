@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="bio-title">
+  <title id="bio-title">Kishan Kumar — Interactive Terminal Bio</title>
+
+  <defs>
+    <linearGradient id="term-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="term-border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6e40c9" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#db2777" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#6d28d9" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, 'Cascadia Code', 'Fira Code', Menlo, Monaco, Consolas, monospace;
+      font-size: 13.5px;
+    }
+    .key { fill: #6d28d9; }
+    .str { fill: #15803d; }
+    .num { fill: #be123c; }
+    .bool { fill: #db2777; font-weight: 600; }
+    .punct { fill: #475569; }
+    .prompt { fill: #db2777; font-weight: 600; }
+    .cmd { fill: #0f172a; }
+
+    .reveal {
+      opacity: 1;
+      animation: softPulse 5s ease-in-out infinite;
+    }
+    @keyframes softPulse {
+      0%, 100% { opacity: 0.94; }
+      50% { opacity: 1; }
+    }
+    .d1 { animation-delay: 0s; }
+    .d2 { animation-delay: 0.2s; }
+    .d3 { animation-delay: 0.4s; }
+    .d4 { animation-delay: 0.6s; }
+    .d5 { animation-delay: 0.8s; }
+    .d6 { animation-delay: 1.0s; }
+    .d7 { animation-delay: 1.2s; }
+    .d8 { animation-delay: 1.4s; }
+    .d9 { animation-delay: 1.6s; }
+    .d10 { animation-delay: 1.8s; }
+    .d11 { animation-delay: 2.0s; }
+    .scan-bar {
+      animation: scanDown 7s linear infinite;
+    }
+    @keyframes scanDown {
+      0% { transform: translateY(0px); opacity: 0; }
+      10% { opacity: 0.12; }
+      90% { opacity: 0.12; }
+      100% { transform: translateY(270px); opacity: 0; }
+    }
+
+    .cursor {
+      animation: blink 1s step-end infinite;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .chase {
+      stroke-dasharray: 240 2800;
+      animation: ch 6s linear infinite;
+    }
+    @keyframes ch {
+      from { stroke-dashoffset: 3040; }
+      to { stroke-dashoffset: 0; }
+    }
+  </style>
+
+  <!-- Container -->
+  <rect x="2" y="2" width="1196" height="316" rx="14" fill="url(#term-bg)" stroke="url(#term-border)" stroke-width="1.3"/>
+  <rect class="chase" x="2" y="2" width="1196" height="316" rx="14" fill="none" stroke="#db2777" stroke-width="1.8" stroke-opacity="0.7"/>
+
+  <!-- Header bar -->
+  <path d="M 2 16 A 14 14 0 0 1 16 2 L 1184 2 A 14 14 0 0 1 1198 16 L 1198 38 L 2 38 Z" fill="#ede9fe"/>
+  <line x1="2" y1="38" x2="1198" y2="38" stroke="#ddd6fe" stroke-width="1"/>
+  <circle cx="24" cy="20" r="5" fill="#ff5f57"/>
+  <circle cx="42" cy="20" r="5" fill="#febc2e"/>
+  <circle cx="60" cy="20" r="5" fill="#28c840"/>
+  <text x="600" y="24" text-anchor="middle" class="mono" font-size="12" fill="#64748b">kishan@bengaluru — profile.json — zsh</text>
+
+  <!-- Subtle animated scan highlight -->
+  <rect class="scan-bar" x="4" y="42" width="1192" height="22" fill="#6d28d9" opacity="0.09"/>
+
+  <!-- Terminal output -->
+  <g transform="translate(32, 66)">
+    <g class="reveal d1">
+      <text x="0" y="0" class="mono"><tspan class="prompt">kishan@bengaluru ~ %</tspan> <tspan class="cmd">cat profile.json</tspan></text>
+    </g>
+
+    <g class="reveal d2">
+      <text x="0" y="26" class="mono punct">{</text>
+    </g>
+
+    <g class="reveal d3">
+      <text x="24" y="50" class="mono"><tspan class="key">"name"</tspan><tspan class="punct">: </tspan><tspan class="str">"Kishan Kumar"</tspan><tspan class="punct">,</tspan></text>
+      <text x="580" y="50" class="mono"><tspan class="key">"location"</tspan><tspan class="punct">: </tspan><tspan class="str">"Bengaluru, India"</tspan><tspan class="punct">,</tspan></text>
+    </g>
+
+    <g class="reveal d4">
+      <text x="24" y="74" class="mono"><tspan class="key">"role"</tspan><tspan class="punct">: </tspan><tspan class="str">"Full Stack Software Engineer"</tspan><tspan class="punct">,</tspan></text>
+      <text x="580" y="74" class="mono"><tspan class="key">"current"</tspan><tspan class="punct">: </tspan><tspan class="str">"Ramxora AI Pvt Ltd (Sep 2026 – Present)"</tspan><tspan class="punct">,</tspan></text>
+    </g>
+
+    <g class="reveal d5">
+      <text x="24" y="98" class="mono"><tspan class="key">"past"</tspan><tspan class="punct">: </tspan><tspan class="punct">[</tspan><tspan class="str">"TopGrep Tech Pvt Ltd"</tspan><tspan class="punct">, </tspan><tspan class="str">"Snipe Tech Pvt Ltd"</tspan><tspan class="punct">],</tspan></text>
+      <text x="580" y="98" class="mono"><tspan class="key">"experience"</tspan><tspan class="punct">: </tspan><tspan class="str">"3+ years"</tspan><tspan class="punct">,</tspan></text>
+    </g>
+
+    <g class="reveal d6">
+      <text x="24" y="122" class="mono"><tspan class="key">"stack"</tspan><tspan class="punct">: </tspan><tspan class="punct">[</tspan><tspan class="str">"Next.js 16"</tspan><tspan class="punct">, </tspan><tspan class="str">"React 19"</tspan><tspan class="punct">, </tspan><tspan class="str">"Node.js"</tspan><tspan class="punct">, </tspan><tspan class="str">"TypeScript"</tspan><tspan class="punct">, </tspan><tspan class="str">"PostgreSQL"</tspan><tspan class="punct">, </tspan><tspan class="str">"MongoDB"</tspan><tspan class="punct">, </tspan><tspan class="str">"AWS"</tspan><tspan class="punct">],</tspan></text>
+    </g>
+
+    <g class="reveal d7">
+      <text x="24" y="146" class="mono"><tspan class="key">"strengths"</tspan><tspan class="punct">: </tspan><tspan class="punct">[</tspan><tspan class="str">"Distributed Locks"</tspan><tspan class="punct">, </tspan><tspan class="str">"Valkey/Redis Caching"</tspan><tspan class="punct">, </tspan><tspan class="str">"App Security"</tspan><tspan class="punct">, </tspan><tspan class="str">"AI Agents"</tspan><tspan class="punct">],</tspan></text>
+    </g>
+
+    <g class="reveal d8">
+      <text x="24" y="170" class="mono"><tspan class="key">"education"</tspan><tspan class="punct">: </tspan><tspan class="str">"B.E. Information Science &amp; Engg · Canara Engineering College (2023)"</tspan><tspan class="punct">,</tspan></text>
+    </g>
+
+    <g class="reveal d9">
+      <text x="24" y="194" class="mono"><tspan class="key">"email"</tspan><tspan class="punct">: </tspan><tspan class="str">"kishanachar8@gmail.com"</tspan><tspan class="punct">,</tspan></text>
+      <text x="580" y="194" class="mono"><tspan class="key">"linkedin"</tspan><tspan class="punct">: </tspan><tspan class="str">"linkedin.com/in/kishan-kumar-dev"</tspan></text>
+    </g>
+
+    <g class="reveal d10">
+      <text x="0" y="218" class="mono punct">}</text>
+    </g>
+
+    <g class="reveal d11">
+      <text x="0" y="242" class="mono"><tspan class="prompt">kishan@bengaluru ~ %</tspan> <tspan class="cmd">echo "Let's build something reliable."</tspan><tspan fill="#db2777" class="cursor"> █</tspan></text>
+    </g>
+  </g>
+</svg>

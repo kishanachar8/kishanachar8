@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 54" width="1200" height="54" role="img" aria-label="GitHub Analytics and Activity">
+  <defs>
+    <linearGradient id="sg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6d28d9"/>
+      <stop offset="35%" stop-color="#db2777"/>
+      <stop offset="70%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <clipPath id="sc"><rect x="0" y="0" width="1200" height="54" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#sc)">
+    <rect width="1200" height="54" fill="#f3f0ff"/>
+    <rect x="0" y="0" width="6" height="54" fill="#6d28d9"/>
+    <rect x="-260" y="0" width="260" height="54" fill="url(#sg)" opacity="0.14">
+      <animate attributeName="x" values="-260;1200" dur="3.9s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="28" cy="27" r="5" fill="#db2777"><animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/></circle>
+    <text x="46" y="33" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', monospace" font-size="17" font-weight="800" fill="#0f172a" letter-spacing="2">05 // ANALYTICS &amp; CONTRIBUTION JOURNEY</text>
+    <text x="1172" y="32" text-anchor="end" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="600" fill="#5b21b6" letter-spacing="1.2">LIVE TELEMETRY</text>
+    <rect x="0" y="52" width="1200" height="2" fill="url(#sg)" opacity="0.7"/>
+  </g>
+</svg>
